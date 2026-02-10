@@ -1,2 +1,1 @@
-# STARTING
-Just few codes to try out GITHUB
+Just uploading my folder.....
